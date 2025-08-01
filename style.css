@@ -1,0 +1,85 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: #ffe6f0;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.quiz-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff0f6;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #ff66a3;
+}
+
+.question {
+  margin-bottom: 20px;
+  border-bottom: 2px dashed #ffb3cc;
+  padding-bottom: 15px;
+}
+
+.options label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 25px;
+  background-color: #ff66a3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff3385;
+}
+
+#results {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #ffb3cc;
+}
+
+.explanation {
+  color: #555;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .quiz-container {
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  body {
+    padding: 10px;
+  }
+}
